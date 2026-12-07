@@ -1,9 +1,5 @@
-
-
-
 <h1>Ivan BonalumI</h1>
 
-      
 Infra &nbsp;<br>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5.svg?style=for-the-badge&logo=Kubernetes&logoColor=white" alt="Kubernetes" /> &nbsp;
 <img src="https://img.shields.io/badge/Helm-0F1689.svg?style=for-the-badge&logo=Helm&logoColor=white" alt="Helm" />&nbsp;
@@ -20,7 +16,6 @@ Infra &nbsp;<br>
   </picture>
 </a>
 
-
 Web &nbsp;<br>
 <img src="https://img.shields.io/badge/express-red?style=for-the-badge&logo=express&logoColor=white&logoSize=auto" alt="express" /> &nbsp;
 <img src="https://img.shields.io/badge/FastAPI-009688.svg?style=for-the-badge&logo=FastAPI&logoColor=white" alt="FastAPI" /> &nbsp;
@@ -36,7 +31,6 @@ Web &nbsp;<br>
   </picture>
 </a>
 
-  
 LLM  &nbsp;<br>
 <img src="https://img.shields.io/badge/Google%20Colab-F9AB00.svg?style=for-the-badge&logo=Google-Colab&logoColor=white" alt="Google Colab" />  &nbsp;
 <img width="120" height="29" alt="logo" src="https://github.com/user-attachments/assets/8eaa917a-6440-4a6c-9402-8b532c07962a" /> &nbsp;
@@ -51,20 +45,11 @@ LLM  &nbsp;<br>
   </picture>
 </a>
 
-
 AgenticML   &nbsp;<br>
 <img src="https://img.shields.io/badge/FLYTE%202-9201ff?style=for-the-badge&logo=linuxfoundation" alt="FLYTE" /> &nbsp;
 <img src="https://img.shields.io/badge/ollama-white?style=for-the-badge&logo=ollama&logoColor=black" alt="ollama" />  &nbsp;
 <a href="https://www.kali.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=kalilinux&logoColor=white&logoSize=auto"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-white?style=for-the-badge&logo=kalilinux&logoColor=black&logoSize=auto"><img alt="Kali Linux" src="https://img.shields.io/badge/-black?style=for-the-badge&logo=kalilinux&logoColor=white"></picture></a>
 
-
-  
 <hr>
 <a href="https://www.linkedin.com/in/ivan-bonalumi-bergamo/"><img alt="LinkedIn" src="https://img.shields.io/badge/Linkedin-white?style=for-the-badge&logo=apachespark&logoColor=0865ec"></a>&nbsp;
 <a href="https://killercoda.com/dbehelitate/scenario/kserve"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/KILLERCODA-0d1117?style=for-the-badge&logo=dassaultsystemes&logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/KILLERCODA-white?style=for-the-badge&logo=dassaultsystemes&logoColor=black"><img alt="killercoda" src="https://img.shields.io/badge/KILLERCODA-0d1117?style=for-the-badge&logo=dassaultsystemes&logoColor=white"></picture></a>
-
-
-
-
-
-
