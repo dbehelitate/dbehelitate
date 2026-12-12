@@ -5,7 +5,7 @@ Infra &nbsp;<br>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5.svg?style=for-the-badge&logo=Kubernetes&logoColor=white" alt="Kubernetes" /> &nbsp;
 <img src="https://img.shields.io/badge/Helm-0F1689.svg?style=for-the-badge&logo=Helm&logoColor=white" alt="Helm" />&nbsp;
 <img src="https://img.shields.io/badge/KServe-555cdf?style=for-the-badge&logo=cloudinary&logoColor=white&logoSize=auto" alt="kserve" /> &nbsp;
-<img width="105" height="30" alt="Screenshot_2026-12-12_19-14-48" src="https://github.com/user-attachments/assets/5d357fc2-f2ef-4cb8-99c8-3fb868d4a4d1" /> &nbsp;
+<img width="105" height="28" alt="Screenshot_2026-12-12_19-14-48" src="https://github.com/user-attachments/assets/5d357fc2-f2ef-4cb8-99c8-3fb868d4a4d1" /> &nbsp;
 <a href="https://killercoda.com/dbehelitate/scenario/kserve">
   <picture>
     <!-- Se il sistema è in Dark Mode: Badge Nero -->
